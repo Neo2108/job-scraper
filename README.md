@@ -1,6 +1,6 @@
 # Job Scraper
 
-A job hunting tool for entry-level SWE and quant roles. It watches the career pages of **66 top companies** (15 quant firms, 51 tech companies) plus the big job boards, and notifies you the moment something new goes up so you can apply first.
+A job hunting tool for entry-level SWE and quant roles. It watches the career pages of **96 top companies** (15 quant firms, 81 tech companies) plus the big job boards, and notifies you the moment something new goes up so you can apply first.
 
 Two independent scripts:
 
@@ -11,9 +11,9 @@ Two independent scripts:
 
 **Quant (15):** Jane Street, Jump Trading, DRW, IMC Trading, Optiver, Akuna Capital, Five Rings, Tower Research Capital, XTX Markets, Point72, PDT Partners, Squarepoint Capital, Virtu Financial, Old Mission Capital, Flow Traders
 
-**Big tech (16):** Amazon, Apple, Google, Meta, Microsoft, Netflix, NVIDIA, Salesforce, Adobe, Uber, Intuit, Twitch, DoorDash, HubSpot, Lyft, Dropbox
+**Big tech and established (26):** Amazon, Apple, Google, Meta, Microsoft, Netflix, NVIDIA, Salesforce, Adobe, Uber, Intel, PayPal, Zoom, Spotify, Intuit, Twitch, DoorDash, HubSpot, Lyft, Dropbox, Zillow, Workday, Twilio, Okta, GitLab, Elastic
 
-**AI / unicorns / startups (35):** OpenAI, Anthropic, xAI, Databricks, Stripe, SpaceX, Anduril, Palantir, Snowflake, Airbnb, Coinbase, Robinhood, Figma, Notion, Scale AI, Waymo, Cloudflare, Datadog, MongoDB, Reddit, Discord, Roblox, Pinterest, Vercel, Brex, Instacart, Affirm, Duolingo, Asana, Airtable, Cursor, Linear, Perplexity, Ramp, Sierra
+**AI / unicorns / startups (55):** OpenAI, Anthropic, xAI, Databricks, Stripe, SpaceX, Anduril, Palantir, Snowflake, Airbnb, Coinbase, Robinhood, Figma, Notion, Scale AI, Waymo, Cloudflare, Datadog, MongoDB, Reddit, Discord, Roblox, Pinterest, Vercel, Brex, Instacart, Affirm, Duolingo, Asana, Airtable, Cursor, Linear, Perplexity, Ramp, Sierra, Cohere, ElevenLabs, Harvey, Zapier, Zoox, Samsara, Klaviyo, Braze, Flexport, Postman, Wiz, Glean, Nuro, Gusto, Chime, Neuralink, Together AI, Mercury, Carta, Temporal
 
 ## How it works
 

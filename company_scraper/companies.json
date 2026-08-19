@@ -328,5 +328,155 @@
     "Company": "Adobe",
     "URL": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced",
     "Location": "US"
+  },
+  {
+    "Company": "Twilio",
+    "URL": "https://boards.greenhouse.io/twilio",
+    "Location": "US/Remote"
+  },
+  {
+    "Company": "Okta",
+    "URL": "https://boards.greenhouse.io/okta",
+    "Location": "US"
+  },
+  {
+    "Company": "GitLab",
+    "URL": "https://boards.greenhouse.io/gitlab",
+    "Location": "Remote"
+  },
+  {
+    "Company": "Elastic",
+    "URL": "https://boards.greenhouse.io/elastic",
+    "Location": "US/Remote"
+  },
+  {
+    "Company": "Samsara",
+    "URL": "https://boards.greenhouse.io/samsara",
+    "Location": "US"
+  },
+  {
+    "Company": "Klaviyo",
+    "URL": "https://boards.greenhouse.io/klaviyo",
+    "Location": "Boston"
+  },
+  {
+    "Company": "Braze",
+    "URL": "https://boards.greenhouse.io/braze",
+    "Location": "New York"
+  },
+  {
+    "Company": "Flexport",
+    "URL": "https://boards.greenhouse.io/flexport",
+    "Location": "US"
+  },
+  {
+    "Company": "Postman",
+    "URL": "https://boards.greenhouse.io/postman",
+    "Location": "San Francisco"
+  },
+  {
+    "Company": "Wiz",
+    "URL": "https://boards.greenhouse.io/wizinc",
+    "Location": "US/Remote"
+  },
+  {
+    "Company": "Glean",
+    "URL": "https://boards.greenhouse.io/gleanwork",
+    "Location": "Palo Alto"
+  },
+  {
+    "Company": "Nuro",
+    "URL": "https://boards.greenhouse.io/nuro",
+    "Location": "Mountain View"
+  },
+  {
+    "Company": "Gusto",
+    "URL": "https://boards.greenhouse.io/gusto",
+    "Location": "US"
+  },
+  {
+    "Company": "Chime",
+    "URL": "https://boards.greenhouse.io/chime",
+    "Location": "San Francisco"
+  },
+  {
+    "Company": "Neuralink",
+    "URL": "https://boards.greenhouse.io/neuralink",
+    "Location": "US"
+  },
+  {
+    "Company": "Together AI",
+    "URL": "https://boards.greenhouse.io/togetherai",
+    "Location": "San Francisco"
+  },
+  {
+    "Company": "Mercury",
+    "URL": "https://boards.greenhouse.io/mercury",
+    "Location": "US/Remote"
+  },
+  {
+    "Company": "Carta",
+    "URL": "https://boards.greenhouse.io/carta",
+    "Location": "US"
+  },
+  {
+    "Company": "Temporal",
+    "URL": "https://boards.greenhouse.io/temporaltechnologies",
+    "Location": "US/Remote"
+  },
+  {
+    "Company": "Spotify",
+    "URL": "https://jobs.lever.co/spotify",
+    "Location": "US/Remote"
+  },
+  {
+    "Company": "Zoox",
+    "URL": "https://jobs.lever.co/zoox",
+    "Location": "Foster City"
+  },
+  {
+    "Company": "Cohere",
+    "URL": "https://jobs.ashbyhq.com/cohere",
+    "Location": "Toronto/San Francisco"
+  },
+  {
+    "Company": "ElevenLabs",
+    "URL": "https://jobs.ashbyhq.com/elevenlabs",
+    "Location": "Remote"
+  },
+  {
+    "Company": "Harvey",
+    "URL": "https://jobs.ashbyhq.com/harvey",
+    "Location": "San Francisco"
+  },
+  {
+    "Company": "Zapier",
+    "URL": "https://jobs.ashbyhq.com/zapier",
+    "Location": "Remote"
+  },
+  {
+    "Company": "Intel",
+    "URL": "https://intel.wd1.myworkdayjobs.com/en-US/External",
+    "Location": "US"
+  },
+  {
+    "Company": "PayPal",
+    "URL": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs",
+    "Location": "US"
+  },
+  {
+    "Company": "Zoom",
+    "URL": "https://zoom.wd5.myworkdayjobs.com/en-US/Zoom",
+    "Location": "US/Remote"
+  },
+  {
+    "Company": "Zillow",
+    "URL": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External",
+    "Location": "US/Remote"
+  },
+  {
+    "Company": "Workday",
+    "URL": "https://workday.wd5.myworkdayjobs.com/en-US/Workday",
+    "Location": "US"
   }
 ]
