@@ -1,0 +1,24 @@
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables (keep .env.example tracked)
+.env
+.env.local
+
+# Logs and debug files
+scraper.log
+*.log
+debug/
+
+# LinkedIn cookies
+boards_scraper/linkedin_cookies.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# macOS junk
+.DS_Store
